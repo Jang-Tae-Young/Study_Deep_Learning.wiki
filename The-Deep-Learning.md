@@ -1,1 +1,0 @@
-In this wiki, I will study various topics of deep learning.
