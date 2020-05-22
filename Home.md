@@ -1,1 +1,1 @@
-Welcome to the Study_Deep_Learning wiki!
+In this wiki, I will study various topics of deep learning.
